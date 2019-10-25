@@ -1,5 +1,6 @@
 ## Home
-* README
+* [README](https://github.com/kerbybit/Elementa/blob/master/README.md)
+* [LICENSE](https://github.com/kerbybit/Elementa/blob/master/LICENSE)
 * Contribute
 ***
 ## Components
